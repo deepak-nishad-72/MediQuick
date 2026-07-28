@@ -46,7 +46,6 @@ const Navbar = () => {
     { path: "/about", label: "About", type: "text" },
     { path: "/products", label: "Products", type: "text" },
     { path: "/categories", label: "Categories", type: "text" },
-    { path: "/offer", label: "Offer", type: "text" },
     { path: "/contact", label: "Contact", type: "text" },
     { path: "/track-order", label: "Track Order", type: "text" },
     { path: "/help-support", label: "Help & Support", type: "text" },
