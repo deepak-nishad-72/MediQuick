@@ -1,10 +1,11 @@
 import {
   FaFacebookF,
   FaInstagram,
-  FaTwitter,
   FaWhatsapp,
   FaPhoneAlt,
 } from "react-icons/fa";
+import { CiLinkedin } from "react-icons/ci";
+
 
 import {
   MdEmail,
@@ -22,7 +23,7 @@ import { FaBriefcaseMedical } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#10703F] text-white mt-20">
+    <footer className="bg-[#0B4F2A] text-white mt-20">
 
       <div className="max-w-7xl mx-auto px-6 py-14">
 
@@ -56,28 +57,29 @@ const Footer = () => {
             <div className="flex gap-4 mt-6">
 
               <a
-                href="#"
+                href="https://www.facebook.com/profile.php?id=100093855240672&locale=en_GB"
                 className="w-10 h-10 rounded-full border border-green-400 flex items-center justify-center hover:bg-white hover:text-green-700 duration-300"
               >
                 <FaFacebookF />
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/deepak_nishad_72/"
                 className="w-10 h-10 rounded-full border border-green-400 flex items-center justify-center hover:bg-white hover:text-green-700 duration-300"
               >
                 <FaInstagram />
               </a>
 
               <a
-                href="#"
+                href="https://www.linkedin.com/in/deepak-nishad-07588a339/"
                 className="w-10 h-10 rounded-full border border-green-400 flex items-center justify-center hover:bg-white hover:text-green-700 duration-300"
               >
-                <FaTwitter />
+                <CiLinkedin />
+
               </a>
 
               <a
-                href="#"
+                href="https://web.whatsapp.com/"
                 className="w-10 h-10 rounded-full border border-green-400 flex items-center justify-center hover:bg-white hover:text-green-700 duration-300"
               >
                 <FaWhatsapp />
@@ -94,12 +96,12 @@ const Footer = () => {
             </h3>
 
             <ul className="space-y-3 text-gray-200">
-              <li><a href="#">Home</a></li>
-              <li><a href="#">Medicines</a></li>
-              <li><a href="#">Categories</a></li>
-              <li><a href="#">Offers</a></li>
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">Contact Us</a></li>
+              <li><a href="/">Home</a></li>
+              <li><a href="/products">Medicines</a></li>
+              <li><a href="/categories">Categories</a></li>
+              <li><a href="/offers">Offers</a></li>
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/contact">Contact Us</a></li>
             </ul>
           </div>
 
@@ -160,8 +162,7 @@ const Footer = () => {
               <div className="flex gap-3">
                 <MdLocationOn className="mt-1 text-xl" />
                 <span>
-                  123, Health Street,
-                  Medical City, Lucknow - 226001
+                 Bishnpur khurd dhanha tola sardar nagar Gorakhpur
                 </span>
               </div>
 
