@@ -1,7 +1,10 @@
 import React from "react";
 import { FaCartPlus } from "react-icons/fa";
+import { useCart } from "../context/CartContext";
 
 const MedicineCard = ({ medicine }) => {
+  const { addToCart } = useCart();
+
   return (
     <div className="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200">
 
@@ -58,13 +61,13 @@ const MedicineCard = ({ medicine }) => {
         </div>
 
         {/* Button */}
-        <a href="#"
-          className="mt-5 w-full bg-[#0B73A7] hover:bg-[#085f8b] text-white py-3 rounded-lg flex justify-center items-center gap-2 font-semibold transition"
+        <button
+          onClick={() => addToCart(medicine)}
+          className="mt-5 w-full bg-[#10703F] hover:bg-[#0b502d] text-white py-3 rounded-xl flex justify-center items-center gap-2 font-semibold transition cursor-pointer shadow-sm hover:shadow-md active:scale-[0.98]"
         >
           <FaCartPlus />
-
-          Buy Now
-        </a>
+          Add to Cart
+        </button>
 
       </div>
     </div>

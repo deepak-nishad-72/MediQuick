@@ -320,9 +320,9 @@ const Home = () => {
                 <p className="font-semibold mt-1 truncate">{item.name}</p>
                 <span className="block text-xl font-semibold text-[#10703F] mt-2">{item.price}</span>
 
-                <div className="p-3 border rounded-xl mt-3 bg-[#00919C] text-white text-center transition-colors duration-200 hover:bg-[#007b85]">
+                <div className="p-3 border rounded-xl mt-3 bg-[#10703F] text-white text-center transition-colors duration-200 hover:bg-[#0b502d]">
                   <a href="#" className="inline-flex items-center justify-center font-semibold gap-3 w-full">
-                    <MdShoppingCartCheckout className="text-xl" /> Buy Now
+                    <MdShoppingCartCheckout className="text-xl" /> Add to Cart
                   </a>
                 </div>
               </motion.div>

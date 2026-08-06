@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { NavLink } from "react-router-dom";
+import { useCart } from "../context/CartContext";
 
 // Fixed this import line from "/h2" to "/hi2"
 import {
@@ -17,6 +18,7 @@ import { CiShoppingCart } from "react-icons/ci";
 const Navbar = () => {
   const [mobileMenu, setMobileMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const { cartCount } = useCart();
 
   useEffect(() => {
     if (mobileMenu) {
@@ -147,8 +149,15 @@ const Navbar = () => {
               <IoPersonOutline size={22} />
               Login
             </NavLink>
-            <NavLink to="/cart" className="flex items-center gap-3 text-gray-700 hover:text-[#10703F]">
-              <CiShoppingCart size={22} />
+            <NavLink to="/cart" className="relative flex items-center gap-3 text-gray-700 hover:text-[#10703F]">
+              <span className="relative">
+                <CiShoppingCart size={22} />
+                {cartCount > 0 && (
+                  <span className="absolute -top-2 -right-2 w-4 h-4 bg-[#10703F] text-white text-[9px] font-extrabold rounded-full flex items-center justify-center">
+                    {cartCount > 99 ? "99+" : cartCount}
+                  </span>
+                )}
+              </span>
               Cart
             </NavLink>
           </div>

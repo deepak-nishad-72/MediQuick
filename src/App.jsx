@@ -5,6 +5,9 @@ import Products from "./pages/Products";
 import Login from "./pages/Login";
 import Forgot_Password from "./pages/Forgot_Password";
 import Categories from "./pages/Categories";
+import Contact from "./pages/Contact";
+import TrackOrder from "./pages/TrackOrder";
+import Cart from "./pages/Cart";
 
 function App() {
   return (
@@ -15,6 +18,9 @@ function App() {
       <Route path="/products" element={<Products/>} />
       <Route path="/forgot-password" element={<Forgot_Password/>} />
       <Route path="/categories" element={<Categories/>} />
+      <Route path="/contact" element={<Contact/>} />
+      <Route path="/track-order" element={<TrackOrder/>} />
+      <Route path="/cart" element={<Cart/>} />
     </Routes>
   );
 }
